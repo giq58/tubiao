@@ -1,0 +1,28 @@
+// ── 自定义 直连 ───────────────────────────────────────────────
+'DOMAIN-SUFFIX,wormhole.app,直连',
+'DOMAIN-SUFFIX,mujicv.com,直连',
+'DOMAIN-SUFFIX,emby.noomi.eu.cc,直连',
+'DOMAIN-SUFFIX,5165163.xyz,直连',
+'DOMAIN-KEYWORD,saodu,直连',
+'DOMAIN-SUFFIX,taotu.ink,直连',
+'DOMAIN-KEYWORD,yusen,直连',
+'DOMAIN-KEYWORD,yuchu,直连',
+'DOMAIN-SUFFIX,emby.kingemby.com,直连',
+'DOMAIN-SUFFIX,entertang.work,直连',
+'DOMAIN-SUFFIX,43998362.xyz,直连',
+'DOMAIN-SUFFIX,baipiaoemby.us.ci,直连',
+'DOMAIN-SUFFIX,mygo.agagag.eu.org,直连',
+'DOMAIN-SUFFIX,mygo2.agagag.eu.org,直连',
+
+'PROCESS-NAME,wetype_installer.exe,直连',
+'PROCESS-NAME,wetype_renderer.exe,直连',
+'PROCESS-NAME,wetype_server.exe,直连',
+'PROCESS-NAME,wetype_service.exe,直连',
+'PROCESS-NAME,wetype_update.exe,直连',
+'PROCESS-NAME,GameViewer.exe,直连',
+'PROCESS-NAME,GameViewerService.exe,直连',
+'PROCESS-NAME,Doubao.exe,直连',
+
+// ── 自定义 PROXY ────────────────────────────────────────────────
+'DOMAIN-SUFFIX,miraiemby.com,默认代理',
+'DOMAIN-SUFFIX,tengotv.cc.cd,默认代理',
